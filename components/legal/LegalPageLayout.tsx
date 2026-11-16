@@ -27,14 +27,6 @@ export function LegalPageLayout({
           </h1>
           <p className="mt-3 text-sm text-muted">Last updated: {lastUpdated}</p>
 
-          <div
-            role="note"
-            className="mt-8 rounded-xl border border-lime-strong/40 bg-lime/10 px-5 py-4 text-sm leading-relaxed text-ink"
-          >
-            This document is provided as a general template and should be
-            reviewed by qualified legal counsel before publication.
-          </div>
-
           <div className="legal-prose mt-8">{children}</div>
         </div>
       </Container>
